@@ -24,6 +24,29 @@ Custom miner name: `c3xmrig`
 
 First launch requires Internet access to download and verify the official C3Pool executable.
 
+
+Extra Config Arguments:
+
+"autosave": true,
+"cpu": {
+    "enabled": true,
+    "huge-pages": true,
+    "huge-pages-jit": true,
+    "yield": true,
+    "asm": true
+},
+"randomx": {
+    "init": -1,
+    "init-avx2": -1,
+    "mode": "auto",
+    "1gb-pages": true,
+    "rdmsr": true,
+    "wrmsr": true,
+    "cache_qos": false,
+    "numa": true,
+    "scratchpad_prefetch_mode": 1
+}
+
 ## Credits
 
 Upstream miner: https://github.com/C3Pool/xmrig-C3
