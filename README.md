@@ -1,9 +1,33 @@
-HiveOS Flight Sheet
+# MeGaMiNeR2018 C3-XMRig v6.26.0-C7 — HiveOS
 
-MeGaMiNeR PowerTuner - with XMRig-C3 compatibility
-Url auto.c3pool.org:33333
-Pass %WORKER_NAME%
-Miner c3xmrig
-Template %WAL%
-Install Url https://github.com/Megaminer2018/c3xmrig/releases/download/v0.5/c3xmrig-0.5.tar.gz
-User Config "autotune": true, "developer-fee": { "accept": true }
+CPU mining integration for HiveOS using the official C3Pool XMRig v6.26.0-C7 upstream release.
+
+## Features
+
+- Linux x86-64 CPU mining
+- HiveOS custom miner integration
+- Configurable wallet, pool and algorithm
+- Huge pages and advanced CPU configuration support
+- Hashrate and accepted/rejected share reporting
+- Automatic upstream binary download with SHA-256 verification
+- No hardcoded wallet or mining pool
+- No additional developer fee
+- Unmodified upstream miner binary
+
+## Installation
+
+Use the attached `c3xmrig-6.26.0_C7.tar.gz` archive as the installation URL in your HiveOS custom miner configuration.
+
+Custom miner name: `c3xmrig`
+
+First launch requires Internet access to download and verify the official C3Pool executable.
+
+## Credits
+
+Upstream miner: https://github.com/C3Pool/xmrig-C3
+
+HiveOS wrapper: MeGaMiNeR2018
+
+## Release status
+
+Pre-release. Wrapper configuration and simulated API statistics tested. Live HiveOS mining validation pending.
