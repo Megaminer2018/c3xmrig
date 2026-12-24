@@ -1,6 +1,6 @@
 # Install, upgrade or roll back
 
-1. Download the wrapper archive and its matching `.sha256` file from the same distribution. In a terminal in the download folder run `sha256sum -c c3xmrig-6.27.0_C3.tar.gz.sha256`. Continue when it prints **OK**.
+1. Download the [MeGaMiNeR-CpU-MiNeR HiveOS archive](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz) and its [SHA-256 checksum](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz.sha256). In a terminal in the download folder run `sha256sum -c c3xmrig-6.27.0_C3.tar.gz.sha256`. Continue when it prints **OK**.
 2. In HiveOS, open your farm and **Flight Sheets**. Duplicate the working sheet if upgrading so you can switch back.
 3. In the CPU miner entry select **Custom → Setup Miner Config**. Paste the complete archive URL, including the filename, into **Installation URL**. Fill in the [configuration fields](HIVEOS_CONFIGURATION.md). Keep any separate GPU miner entry as configured.
 4. Save the flight sheet and apply it to your chosen worker. Changes to the flight sheet may restart other miners according to HiveOS behavior. Select an approved test window.

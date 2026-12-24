@@ -1,6 +1,6 @@
-# C3XMRig for HiveOS
+# MeGaMiNeR-CpU-MiNeR
 
-Run the official C3Pool XMRig CPU miner alongside your GPU miner. Choose your own wallet and pool in a HiveOS flight sheet, set how much CPU capacity to use and see your thread hashrates and accepted shares in HiveOS.
+MeGaMiNeR-CpU-MiNeR is an independent HiveOS integration for the C3Pool fork of XMRig. Run the official C3Pool XMRig CPU miner alongside your GPU miner. Choose your own wallet and pool in a HiveOS flight sheet, set how much CPU capacity to use and see your thread hashrates and accepted shares in HiveOS.
 
 | Component | Version or requirement |
 | --- | --- |
@@ -11,7 +11,15 @@ Run the official C3Pool XMRig CPU miner alongside your GPU miner. Choose your ow
 | Local statistics | Restricted, authenticated HTTP on loopback port 18067 |
 | Added wrapper fee | 0% |
 
-**Quick start.** Select your XMR wallet, choose **Custom** in your flight sheet, and enter `c3xmrig` as the miner name. Paste the supplied archive URL in **Installation URL**. Set wallet template to `%WAL%`, pool to `auto.c3pool.org:19999`, and password to `%WORKER_NAME%` if you use your worker name as the pool password. Save and apply to your test worker. The first start downloads and checks the engine. [Installation and rollback](docs/INSTALLATION.md) · [Flight sheet settings](docs/HIVEOS_CONFIGURATION.md)
+**Quick start.** Select your XMR wallet, choose **Custom** in your flight sheet, and enter `c3xmrig` as the miner name. Paste the HiveOS package URL below in **Installation URL**. Set wallet template to `%WAL%`, pool to `auto.c3pool.org:19999`, and password to `%WORKER_NAME%` if you use your worker name as the pool password. Save and apply to your test worker. The first start downloads and checks the engine. [Installation and rollback](docs/INSTALLATION.md) · [Flight sheet settings](docs/HIVEOS_CONFIGURATION.md)
+
+**HiveOS installation URL**
+
+```text
+https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz
+```
+
+[Download SHA-256 checksum](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz.sha256)
 
 For a half-thread trial, enter `{"cpu":{"max-threads-hint":50}}` in **Extra config arguments**. On an existing sheet add the member inside its existing CPU object. Look for the selected CPU mining profile and thread count in the miner log. [CPU options](docs/CPU_CONFIGURATION.md)
 

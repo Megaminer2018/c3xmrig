@@ -1,6 +1,8 @@
 # Release notes
 
-## v1.1 — C3Pool XMRig 6.27.0-C3
+## MeGaMiNeR-CpU-MiNeR v1.1
+
+HiveOS integration for C3Pool XMRig 6.27.0-C3. Existing flight sheets continue to use the custom miner name `c3xmrig`.
 
 - Fetches the pinned official static Linux x86-64 engine and verifies archive and executable hashes.
 - Supports multiple flight sheet pool lines, explicit TLS endpoints, CPU thread hints and opt-in RandomX settings.
