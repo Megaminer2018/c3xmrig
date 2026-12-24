@@ -1,0 +1,17 @@
+{
+  "autosave": true,
+  "background": false,
+  "cpu": {"enabled": true, "max-threads-hint": 50, "huge-pages": false, "yield": true},
+  "randomx": {"1gb-pages": false, "rdmsr": false, "wrmsr": false, "cache_qos": false},
+  "opencl": false,
+  "cuda": false,
+  "http": {"enabled": false},
+  "pools": [{
+    "url": "auto.c3pool.org:19999",
+    "user": "REPLACE_WITH_YOUR_XMR_ADDRESS",
+    "pass": "worker1",
+    "algo": "rx/0",
+    "keepalive": true,
+    "tls": false
+  }]
+}

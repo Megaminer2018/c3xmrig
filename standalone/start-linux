@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Start the verified C3Pool XMRig engine with the user's local configuration."""
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+sys.dont_write_bytecode = True
+from integration import BINARY_SHA, SIZE, URL, digest, install
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--version", action="store_true", help="verify and print the engine version")
+    mode.add_argument("--dry-run", action="store_true", help="check the configuration and exit")
+    args = parser.parse_args()
+    root = Path(__file__).resolve().parent
+    os.chdir(root)
+    os.umask(0o077)
+    config = root / "config.json"
+    if not args.version:
+        if not config.exists():
+            with config.open("xb") as out:
+                out.write((root / "config.example.json").read_bytes())
+        data = json.loads(config.read_text(encoding="utf-8-sig"))
+        users = [p.get("user") for p in data["pools"] if p.get("enabled", True)]
+        if not users or any(not isinstance(u, str) or not u.strip() or u == "REPLACE_WITH_YOUR_XMR_ADDRESS" for u in users):
+            sys.exit("Edit config.json and enter your pool wallet in user, then run again.")
+    binary = root / "xmrig"
+    if binary.is_symlink() or not binary.is_file() or digest(binary) != BINARY_SHA:
+        with tempfile.TemporaryDirectory(dir=root, prefix=".download-") as tmp:
+            archive = Path(tmp) / "upstream.tar.gz"
+            subprocess.run(["curl", "-q", "--fail", "--show-error", "--silent", "--location",
+                            "--proto", "=https", "--proto-redir", "=https", "--retry", "2",
+                            "--max-time", "120", "--max-filesize", str(SIZE),
+                            "--output", archive, URL], check=True)
+            install(archive, binary)
+    opts = ["--version"] if args.version else ["--config=config.json"]
+    if args.dry_run:
+        opts.append("--dry-run")
+    os.execv(binary, [str(binary), *opts])
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, KeyError, TypeError, OSError, subprocess.SubprocessError) as exc:
+        sys.exit(str(exc))
