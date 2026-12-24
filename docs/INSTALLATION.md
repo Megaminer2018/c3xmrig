@@ -2,7 +2,7 @@
 
 1. Download the [MeGaMiNeR-CpU-MiNeR HiveOS archive](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz) and its [SHA-256 checksum](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/c3xmrig-6.27.0_C3.tar.gz.sha256). In a terminal in the download folder run `sha256sum -c c3xmrig-6.27.0_C3.tar.gz.sha256`. Continue when it prints **OK**.
 2. In HiveOS, open your farm and **Flight Sheets**. Duplicate the working sheet if upgrading so you can switch back.
-3. In the CPU miner entry select **Custom → Setup Miner Config**. Paste the complete archive URL, including the filename, into **Installation URL**. Fill in the [configuration fields](HIVEOS_CONFIGURATION.md). Keep any separate GPU miner entry as configured.
+3. In the CPU miner entry select **Custom → Setup Miner Config**. Paste the complete archive URL, including the filename, into **Installation URL**. Use the [flight sheet screenshot and copyable settings](HIVEOS_CONFIGURATION.md) to fill in the fields. Keep any separate GPU miner entry as configured.
 4. Save the flight sheet and apply it to your chosen worker. Changes to the flight sheet may restart other miners according to HiveOS behavior. Select an approved test window.
 5. Open the CPU miner console. On a fresh installation GitHub must be reachable over HTTPS. Each launch verifies the cached executable. The first start may spend time calibrating algorithms before connecting.
 6. Check the selected pool and CPU thread count, wait for an accepted share and confirm hashrate and share counters in HiveOS. Review CPU temperature and power during the test.

@@ -15,7 +15,7 @@ For a standalone Linux x86-64 system, extract the launcher package into a writab
 
 **Windows x64 launcher.** Microsoft Defender quarantined the official engine during the Windows 11 check with detection `Trojan:Win64/HashvaultMiner.A`. Engine startup and live mining on Windows remain unverified. [Windows ZIP](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-windows-x64.zip) · [SHA-256](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-windows-x64.zip.sha256) · [Windows guide](standalone/windows/README.md)
 
-**Quick start.** Select your XMR wallet, choose **Custom** in your flight sheet, and enter `c3xmrig` as the miner name. Paste the HiveOS package URL below in **Installation URL**. Set wallet template to `%WAL%`, pool to `auto.c3pool.org:19999`, and password to `%WORKER_NAME%` if you use your worker name as the pool password. Save and apply to your test worker. The first start downloads and checks the engine. [Installation and rollback](docs/INSTALLATION.md) · [Flight sheet settings](docs/HIVEOS_CONFIGURATION.md)
+**Quick start.** Select your XMR wallet, choose **Custom** in your flight sheet, and enter `c3xmrig` as the miner name. Paste the HiveOS package URL below in **Installation URL**. Set wallet template to `%WAL%`, pool to `auto.c3pool.org:19999`, and password to `%WORKER_NAME%` if you use your worker name as the pool password. Save and apply to your test worker. The first start downloads and checks the engine. [Installation and rollback](docs/INSTALLATION.md) · [HiveOS screenshot and suggested extra config](docs/HIVEOS_CONFIGURATION.md)
 
 **HiveOS installation URL**
 

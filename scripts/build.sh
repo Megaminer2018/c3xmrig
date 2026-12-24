@@ -9,6 +9,7 @@ mkdir -p "$root/docs" "$root/examples"
 install -m 755 h-{config,run,stats}.sh "$root/"
 install -m 644 h-manifest.conf integration.py LICENSE README.md CREDITS.md CHANGELOG.md "$root/"
 install -m 644 docs/{BUILD_AND_VERIFY,CPU_CONFIGURATION,HIVEOS_CONFIGURATION,INSTALLATION,TROUBLESHOOTING}.md "$root/docs/"
+install -m 644 docs/hiveos-custom-configuration.png "$root/docs/"
 install -m 644 examples/half-threads.json "$root/examples/"
 chmod 755 "$root" "$root/docs" "$root/examples"
 archive=c3xmrig-6.27.0_C3.tar.gz
