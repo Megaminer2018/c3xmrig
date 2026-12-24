@@ -13,6 +13,8 @@ MeGaMiNeR-CpU-MiNeR is an independent HiveOS integration for the C3Pool fork of 
 
 For a standalone Linux x86-64 system, extract the launcher package into a writable folder and run `./start-linux --version`. On first use it downloads the official engine and verifies its checksum. [Linux download](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-linux-x86_64.tar.gz) · [SHA-256](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-linux-x86_64.tar.gz.sha256) · [Linux setup guide](standalone/README.md)
 
+**Windows x64 launcher.** Microsoft Defender quarantined the official engine during the Windows 11 check with detection `Trojan:Win64/HashvaultMiner.A`. Engine startup and live mining on Windows remain unverified. [Windows ZIP](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-windows-x64.zip) · [SHA-256](https://github.com/Megaminer2018/c3xmrig/releases/download/v1.1/MeGaMiNeR-CpU-MiNeR-v1.1-windows-x64.zip.sha256) · [Windows guide](standalone/windows/README.md)
+
 **Quick start.** Select your XMR wallet, choose **Custom** in your flight sheet, and enter `c3xmrig` as the miner name. Paste the HiveOS package URL below in **Installation URL**. Set wallet template to `%WAL%`, pool to `auto.c3pool.org:19999`, and password to `%WORKER_NAME%` if you use your worker name as the pool password. Save and apply to your test worker. The first start downloads and checks the engine. [Installation and rollback](docs/INSTALLATION.md) · [Flight sheet settings](docs/HIVEOS_CONFIGURATION.md)
 
 **HiveOS installation URL**
